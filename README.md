@@ -1,7 +1,7 @@
 # Igira Provisoire Desktop — Official Releases
 
 Official Windows binary distribution repository for the **Igira Provisoire** desktop applications:
-- **Igira Student Client** — High-speed, offline-ready driving theory practice & exam simulator for driving school computer labs.
+- **Igira Student Client** — High-speed, driving theory practice & exam simulator for driving school computer labs.
 - **Igira School Management** — Centralized school dashboard for managing licenses, student seats, exam records, and offline sync.
 
 ---
